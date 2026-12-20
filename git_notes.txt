@@ -1,0 +1,6 @@
+Before git add, mypage.html was untracked.
+After git add, mypage.html appeared under
+Changes to be committed.
+
+The staging area is used to select and prepare
+changes that will be included in the next commit.
